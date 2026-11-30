@@ -56,6 +56,11 @@ A winter miniature scene exploring character identity, environment continuity an
 
 **Breakdown:** [Playblast → AI render](fisherman/playblast_to_render_breakdown.mp4)
 
+
+https://github.com/user-attachments/assets/007d9b5b-ca9b-4295-9f39-dae499387f9f
+
+
+
 ## 02 / Download workflows
 
 ### P2R Core — Generative rendering
