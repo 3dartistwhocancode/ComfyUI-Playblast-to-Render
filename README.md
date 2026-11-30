@@ -36,6 +36,14 @@ A character interaction shot used to explore reference-guided rendering, object-
 
 **Breakdowns:** [Playblast → AI render](underwater/playblast_to_render_breakdown.mp4) · [AI render → Final composite](underwater/render_to_composite_breakdown.mp4)
 
+
+https://github.com/user-attachments/assets/33fc3f94-fdf7-4eef-a36b-443f6b8f0cc1
+
+
+
+https://github.com/user-attachments/assets/87499146-d224-4b35-9725-2eba24d2b468
+
+
 ### Fisherman scene
 
 A winter miniature scene exploring character identity, environment continuity and the interaction between a fisherman, fishing rig and suspended handbag.
