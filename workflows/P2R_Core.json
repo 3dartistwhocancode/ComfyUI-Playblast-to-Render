@@ -1,0 +1,1783 @@
+{
+  "id": "94732b3b-d879-4bc2-ab6c-0f0983158514",
+  "revision": 0,
+  "last_node_id": 604,
+  "last_link_id": 925,
+  "nodes": [
+    {
+      "id": 389,
+      "type": "GetNode",
+      "pos": [
+        -1243.449630752567,
+        8759.805042720487
+      ],
+      "size": [
+        225.00000000000003,
+        61.999982310107086
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            764
+          ]
+        }
+      ],
+      "title": "Get_character_reference_01",
+      "widgets_values": [
+        "character_reference_01"
+      ],
+      "widgets_values_named": {
+        "Constant": "character_reference_01"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 387,
+      "type": "GetNode",
+      "pos": [
+        -1243.449630752567,
+        9000.185145845022
+      ],
+      "size": [
+        231.3917119971688,
+        61.999968226855415
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            767
+          ]
+        }
+      ],
+      "title": "Get_prop_reference",
+      "widgets_values": [
+        "prop_reference"
+      ],
+      "widgets_values_named": {
+        "Constant": "prop_reference"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 388,
+      "type": "GetNode",
+      "pos": [
+        -1242.1248014584814,
+        9120.37519740729
+      ],
+      "size": [
+        228.35034141182877,
+        61.99999470336857
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            768
+          ]
+        }
+      ],
+      "title": "Get_prop_detail_reference",
+      "widgets_values": [
+        "prop_detail_reference"
+      ],
+      "widgets_values_named": {
+        "Constant": "prop_detail_reference"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 406,
+      "type": "GetNode",
+      "pos": [
+        -1244.8617562026773,
+        8879.995094282755
+      ],
+      "size": [
+        226.40148076516437,
+        61.99999639335876
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            765
+          ]
+        }
+      ],
+      "title": "Get_character_reference_02",
+      "widgets_values": [
+        "character_reference_02"
+      ],
+      "widgets_values_named": {
+        "Constant": "character_reference_02"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 356,
+      "type": "ByteDance2ReferenceNode",
+      "pos": [
+        -868.4133755222288,
+        8795.978225691126
+      ],
+      "size": [
+        846.9851090260929,
+        671.0131954668307
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ByteDance2ReferenceNode"
+      },
+      "inputs": [
+        {
+          "name": "model.duration",
+          "type": "INT",
+          "widget": {
+            "name": "model.duration"
+          },
+          "link": 715
+        },
+        {
+          "name": "model.reference_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "model.reference_images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 762
+        },
+        {
+          "name": "model.reference_images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 763
+        },
+        {
+          "name": "model.reference_images.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 764
+        },
+        {
+          "name": "model.reference_images.image_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 765
+        },
+        {
+          "name": "model.reference_images.image_5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 767
+        },
+        {
+          "name": "model.reference_images.image_6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 768
+        },
+        {
+          "name": "model.reference_images.image_7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 769
+        },
+        {
+          "name": "model.reference_images.image_8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "model.reference_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "model.reference_videos.video_1",
+          "shape": 7,
+          "type": "VIDEO",
+          "link": 708
+        },
+        {
+          "name": "model.reference_videos.video_2",
+          "shape": 7,
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "model.reference_audios",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "model.reference_audios.audio_1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "model.reference_assets",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "model.reference_assets.asset_1",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            652
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Seedance 2.0",
+        "Transform video_1 into a fully rendered cinematic 3D animated shot, using image_1 as the primary visual target.\n\n**Reference Images**\n- image_1: First beauty frame; primary rendering style, materials, lighting and color palette.\n- image_2: Intended final pose and composition.\n- image_3: Primary character design or character-and-prop interaction reference.\n- image_4: Secondary character or additional character design reference.\n- image_5: Main prop design and materials.\n- image_6: Prop detail and physical attachment reference.\n- image_7: Clean environment plate; exact geometry and spatial layout.\n\n**Scene and Performance**\n[Describe the shot action, character intentions, key poses, object interactions and ending here.]\n\n**Animation Direction**\nUse video_1 as detailed animation previs for choreography, timing, staging, camera and spatial relationships. Refine intermediate movements and subtle secondary motion while preserving the original performance, character proportions, physical connections and camera movement.\n\n**Rendering and Environment**\nMatch image_1 throughout the shot. Use the playblast as motion and spatial reference, not final appearance. Preserve the exact environment layout in image_7, including the ending. Maintain consistent character identity, geometry, materials and lighting. Do not introduce unrequested objects or camera movements. Keep the image sufficiently sharp for further compositing.\n\nA single continuous shot with stable environmental continuity and refined cinematic rendering.",
+        "1080p",
+        "16:9",
+        10,
+        false,
+        true,
+        "randomize",
+        false,
+        "randomize",
+        false
+      ],
+      "widgets_values_named": {
+        "model": "Seedance 2.0",
+        "model.prompt": "Transform video_1 into a fully rendered cinematic 3D animated shot, using image_1 as the primary visual target.\n\n**Reference Images**\n- image_1: First beauty frame; primary rendering style, materials, lighting and color palette.\n- image_2: Intended final pose and composition.\n- image_3: Primary character design or character-and-prop interaction reference.\n- image_4: Secondary character or additional character design reference.\n- image_5: Main prop design and materials.\n- image_6: Prop detail and physical attachment reference.\n- image_7: Clean environment plate; exact geometry and spatial layout.\n\n**Scene and Performance**\n[Describe the shot action, character intentions, key poses, object interactions and ending here.]\n\n**Animation Direction**\nUse video_1 as detailed animation previs for choreography, timing, staging, camera and spatial relationships. Refine intermediate movements and subtle secondary motion while preserving the original performance, character proportions, physical connections and camera movement.\n\n**Rendering and Environment**\nMatch image_1 throughout the shot. Use the playblast as motion and spatial reference, not final appearance. Preserve the exact environment layout in image_7, including the ending. Maintain consistent character identity, geometry, materials and lighting. Do not introduce unrequested objects or camera movements. Keep the image sufficiently sharp for further compositing.\n\nA single continuous shot with stable environmental continuity and refined cinematic rendering.",
+        "model.resolution": "1080p",
+        "model.ratio": "16:9",
+        "model.duration": 10,
+        "model.generate_audio": false,
+        "model.auto_downscale": true,
+        "model.auto_upscale": "randomize",
+        "seed": false,
+        "control_after_generate": "randomize",
+        "watermark": false
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 359,
+      "type": "SaveVideo",
+      "pos": [
+        23.113003563228858,
+        8795.978225691126
+      ],
+      "size": [
+        1379.5124014947212,
+        671.0270748406988
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 652
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "P2R/beauty_render",
+        "mp4",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "P2R/beauty_render",
+        "format": "mp4",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "title": "SAVE — BEAUTY RENDER"
+    },
+    {
+      "id": 428,
+      "type": "VHS_LoadVideo",
+      "pos": [
+        419.55703134416046,
+        6588.261769990715
+      ],
+      "size": [
+        261.4306640625,
+        459.80474853515625
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VHS_LoadVideo"
+      },
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            703
+          ]
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": null
+        },
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "links": [
+            711
+          ]
+        }
+      ],
+      "widgets_values": {
+        "video": "playblast.mp4",
+        "force_rate": 0,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 0,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "None",
+        "choose video to upload": "image",
+        "videopreview": {
+          "hidden": true,
+          "paused": true,
+          "params": {}
+        }
+      },
+      "widgets_values_named": {
+        "video": "playblast.mp4",
+        "force_rate": 0,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 0,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "None",
+        "choose video to upload": "image",
+        "videopreview": {
+          "hidden": true,
+          "paused": true,
+          "params": {}
+        }
+      },
+      "title": "PLAYBLAST — DURATION INPUT (SAME VIDEO)"
+    },
+    {
+      "id": 394,
+      "type": "SetNode",
+      "pos": [
+        1027.7501396018888,
+        6588.683358753398
+      ],
+      "size": [
+        225,
+        107.578125
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "base_images"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 703
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Set_base_images",
+      "widgets_values": [
+        "base_images"
+      ],
+      "widgets_values_named": {
+        "Constant": "base_images"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 395,
+      "type": "GetNode",
+      "pos": [
+        -1242.1248014584814,
+        9360.755300531824
+      ],
+      "size": [
+        225,
+        106.25
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            708
+          ]
+        }
+      ],
+      "title": "Get_base_video",
+      "widgets_values": [
+        "base_video"
+      ],
+      "widgets_values_named": {
+        "Constant": "base_video"
+      }
+    },
+    {
+      "id": 443,
+      "type": "VHS_VideoInfo",
+      "pos": [
+        714.6622555842949,
+        6797.152481357694
+      ],
+      "size": [
+        261.328125,
+        295.125
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VHS_VideoInfo"
+      },
+      "inputs": [
+        {
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "link": 711
+        }
+      ],
+      "outputs": [
+        {
+          "name": "source_fps🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_frame_count🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_duration🟨",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "source_width🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "source_height🟨",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_fps🟦",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "loaded_frame_count🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_duration🟦",
+          "type": "FLOAT",
+          "links": [
+            713
+          ]
+        },
+        {
+          "name": "loaded_width🟦",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "loaded_height🟦",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "widgets_values": {}
+    },
+    {
+      "id": 445,
+      "type": "GetNode",
+      "pos": [
+        -1236.1248014584814,
+        9525.195352094092
+      ],
+      "size": [
+        225,
+        106.25
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            715
+          ]
+        }
+      ],
+      "title": "Get_duration",
+      "widgets_values": [
+        "duration"
+      ],
+      "widgets_values_named": {
+        "Constant": "duration"
+      },
+      "color": "#1b4669",
+      "bgcolor": "#29699c"
+    },
+    {
+      "id": 447,
+      "type": "CM_FloatToInt",
+      "pos": [
+        1055.9606549008822,
+        6931.9472952591
+      ],
+      "size": [
+        270,
+        103.59375
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 29,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CM_FloatToInt"
+      },
+      "inputs": [
+        {
+          "name": "a",
+          "type": "FLOAT",
+          "widget": {
+            "name": "a"
+          },
+          "link": 713
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            714
+          ]
+        }
+      ],
+      "widgets_values": [
+        0
+      ],
+      "widgets_values_named": {
+        "a": 0
+      }
+    },
+    {
+      "id": 448,
+      "type": "SetNode",
+      "pos": [
+        1046.8413515707807,
+        6991.256327156531
+      ],
+      "size": [
+        225,
+        107.578125
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "duration"
+      },
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 714
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": []
+        }
+      ],
+      "title": "Set_duration",
+      "widgets_values": [
+        "duration"
+      ],
+      "widgets_values_named": {
+        "Constant": "duration"
+      },
+      "color": "#1b4669",
+      "bgcolor": "#29699c"
+    },
+    {
+      "id": 479,
+      "type": "SetNode",
+      "pos": [
+        -965.7233086393353,
+        7340.0024738424345
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "prop_reference"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 754
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_prop_reference",
+      "widgets_values": [
+        "prop_reference"
+      ],
+      "widgets_values_named": {
+        "Constant": "prop_reference"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 480,
+      "type": "LoadImage",
+      "pos": [
+        -1296.4889336393353,
+        7764.002473842434
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            756
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "prop_detail_reference.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "prop_detail_reference.png",
+        "upload": "image"
+      },
+      "title": "PROP DETAIL REFERENCE"
+    },
+    {
+      "id": 481,
+      "type": "SetNode",
+      "pos": [
+        -304.1920586393353,
+        7340.002473842435
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "character_reference_02"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 755
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_character_reference_02",
+      "widgets_values": [
+        "character_reference_02"
+      ],
+      "widgets_values_named": {
+        "Constant": "character_reference_02"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 482,
+      "type": "LoadImage",
+      "pos": [
+        -634.9576836393353,
+        7764.002473842434
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            757
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "character_reference_01.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "character_reference_01.png",
+        "upload": "image"
+      },
+      "title": "CHARACTER REFERENCE 01"
+    },
+    {
+      "id": 483,
+      "type": "LoadImage",
+      "pos": [
+        -634.9576836393353,
+        7340.0024738424345
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            755
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "character_reference_02.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "character_reference_02.png",
+        "upload": "image"
+      },
+      "title": "CHARACTER REFERENCE 02"
+    },
+    {
+      "id": 484,
+      "type": "SetNode",
+      "pos": [
+        -965.7233086393353,
+        7764.002473842434
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "prop_detail_reference"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 756
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_prop_detail_reference",
+      "widgets_values": [
+        "prop_detail_reference"
+      ],
+      "widgets_values_named": {
+        "Constant": "prop_detail_reference"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 485,
+      "type": "SetNode",
+      "pos": [
+        -304.1920586393353,
+        7764.002473842434
+      ],
+      "size": [
+        282.765625,
+        346
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "character_reference_01"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 757
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_character_reference_01",
+      "widgets_values": [
+        "character_reference_01"
+      ],
+      "widgets_values_named": {
+        "Constant": "character_reference_01"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 486,
+      "type": "LoadImage",
+      "pos": [
+        -1296.4889336393353,
+        7340.0024738424345
+      ],
+      "size": [
+        282.765625,
+        339.59375
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            754
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "prop_reference.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "prop_reference.png",
+        "upload": "image"
+      },
+      "title": "PROP REFERENCE"
+    },
+    {
+      "id": 487,
+      "type": "LoadImage",
+      "pos": [
+        232.0984115834956,
+        7364.002473842435
+      ],
+      "size": [
+        270,
+        102
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            759
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "FIRST BEAUTY FRAME",
+      "widgets_values": [
+        "first_beauty.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "first_beauty.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 488,
+      "type": "LoadImage",
+      "pos": [
+        232.0984115834956,
+        7764.002473842434
+      ],
+      "size": [
+        270,
+        102
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            760
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "LAST BEAUTY FRAME",
+      "widgets_values": [
+        "last_beauty.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "last_beauty.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 490,
+      "type": "SetNode",
+      "pos": [
+        -433.1702451042152,
+        6601.873958897393
+      ],
+      "size": [
+        657.78125,
+        107.578125
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "base_video"
+      },
+      "inputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "link": 758
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "title": "Set_base_video",
+      "widgets_values": [
+        "base_video"
+      ],
+      "widgets_values_named": {
+        "Constant": "base_video"
+      }
+    },
+    {
+      "id": 491,
+      "type": "LoadVideo",
+      "pos": [
+        -1240.3340280120522,
+        6601.873958897393
+      ],
+      "size": [
+        657.78125,
+        479.6875
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            758
+          ]
+        }
+      ],
+      "widgets_values": [
+        "playblast.mp4",
+        "image"
+      ],
+      "widgets_values_named": {
+        "file": "playblast.mp4",
+        "upload": "image"
+      },
+      "title": "PLAYBLAST — RENDER INPUT"
+    },
+    {
+      "id": 492,
+      "type": "LoadImage",
+      "pos": [
+        776.1159693447935,
+        7357.5962238424345
+      ],
+      "size": [
+        270,
+        102
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            761
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "CLEAN ENVIRONMENT PLATE",
+      "widgets_values": [
+        "background_clean_plate.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "background_clean_plate.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 494,
+      "type": "SetNode",
+      "pos": [
+        534.1071904641445,
+        7364.002473842435
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "first_beauty"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 759
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Set_first_beauty",
+      "widgets_values": [
+        "first_beauty"
+      ],
+      "widgets_values_named": {
+        "Constant": "first_beauty"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 495,
+      "type": "SetNode",
+      "pos": [
+        534.1071904641445,
+        7764.002473842434
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "last_beauty"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 760
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_last_beauty",
+      "widgets_values": [
+        "last_beauty"
+      ],
+      "widgets_values_named": {
+        "Constant": "last_beauty"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 496,
+      "type": "SetNode",
+      "pos": [
+        1078.1247482254425,
+        7357.5962238424345
+      ],
+      "size": [
+        229.050390625,
+        58
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "background_clean_plate"
+      },
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 761
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "title": "Set_background_clean_plate",
+      "widgets_values": [
+        "background_clean_plate"
+      ],
+      "widgets_values_named": {
+        "Constant": "background_clean_plate"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 497,
+      "type": "GetNode",
+      "pos": [
+        -1244.8708060879521,
+        8638.498229269328
+      ],
+      "size": [
+        226.4211753353852,
+        62.18640935415446
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            763
+          ]
+        }
+      ],
+      "title": "Get_last_beauty",
+      "widgets_values": [
+        "last_beauty"
+      ],
+      "widgets_values_named": {
+        "Constant": "last_beauty"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 498,
+      "type": "GetNode",
+      "pos": [
+        -1246.2221117972638,
+        8508.772881175535
+      ],
+      "size": [
+        227.77248104469683,
+        62.1864163957803
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            762
+          ]
+        }
+      ],
+      "title": "Get_first_beauty",
+      "widgets_values": [
+        "first_beauty"
+      ],
+      "widgets_values_named": {
+        "Constant": "first_beauty"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 499,
+      "type": "GetNode",
+      "pos": [
+        -1242.1248014584814,
+        9240.565248969557
+      ],
+      "size": [
+        231,
+        61.99999470336857
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            769
+          ]
+        }
+      ],
+      "title": "Get_background_clean_plate",
+      "widgets_values": [
+        "background_clean_plate"
+      ],
+      "widgets_values_named": {
+        "Constant": "background_clean_plate"
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    }
+  ],
+  "links": [
+    [
+      703,
+      428,
+      0,
+      394,
+      0,
+      "IMAGE"
+    ],
+    [
+      711,
+      428,
+      3,
+      443,
+      0,
+      "VHS_VIDEOINFO"
+    ],
+    [
+      713,
+      443,
+      7,
+      447,
+      0,
+      "FLOAT"
+    ],
+    [
+      714,
+      447,
+      0,
+      448,
+      0,
+      "INT"
+    ],
+    [
+      754,
+      486,
+      0,
+      479,
+      0,
+      "IMAGE"
+    ],
+    [
+      755,
+      483,
+      0,
+      481,
+      0,
+      "IMAGE"
+    ],
+    [
+      756,
+      480,
+      0,
+      484,
+      0,
+      "IMAGE"
+    ],
+    [
+      757,
+      482,
+      0,
+      485,
+      0,
+      "IMAGE"
+    ],
+    [
+      758,
+      491,
+      0,
+      490,
+      0,
+      "VIDEO"
+    ],
+    [
+      759,
+      487,
+      0,
+      494,
+      0,
+      "IMAGE"
+    ],
+    [
+      760,
+      488,
+      0,
+      495,
+      0,
+      "IMAGE"
+    ],
+    [
+      761,
+      492,
+      0,
+      496,
+      0,
+      "IMAGE"
+    ],
+    [
+      715,
+      445,
+      0,
+      356,
+      0,
+      "INT"
+    ],
+    [
+      762,
+      498,
+      0,
+      356,
+      2,
+      "IMAGE"
+    ],
+    [
+      708,
+      395,
+      0,
+      356,
+      11,
+      "VIDEO"
+    ],
+    [
+      763,
+      497,
+      0,
+      356,
+      3,
+      "IMAGE"
+    ],
+    [
+      764,
+      389,
+      0,
+      356,
+      4,
+      "IMAGE"
+    ],
+    [
+      765,
+      406,
+      0,
+      356,
+      5,
+      "IMAGE"
+    ],
+    [
+      767,
+      387,
+      0,
+      356,
+      6,
+      "IMAGE"
+    ],
+    [
+      768,
+      388,
+      0,
+      356,
+      7,
+      "IMAGE"
+    ],
+    [
+      769,
+      499,
+      0,
+      356,
+      8,
+      "IMAGE"
+    ],
+    [
+      652,
+      356,
+      0,
+      359,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 4,
+      "title": "00 — REFERENCE-GUIDED GENERATIVE RENDERING",
+      "bounding": [
+        -1306.4889336393355,
+        8367.352392074663,
+        2754.9376476799825,
+        1570.67549374591
+      ],
+      "color": "#444",
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "PLAYBLAST INFO EXTRACTION",
+      "bounding": [
+        398.3644476555435,
+        6504.717753652292,
+        909.7603005698991,
+        673.5453355208938
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 13,
+      "title": "REFERENCE ASSETS",
+      "bounding": [
+        -1306.4889336393353,
+        7270.0024738424345,
+        1429.7174056272831,
+        985.7612017301526
+      ],
+      "color": "#b58b2a",
+      "flags": {}
+    },
+    {
+      "id": 14,
+      "title": "PLAYBLAST VIDEO SOURCE",
+      "bounding": [
+        -1306.4889336393353,
+        6504.717753652292,
+        1659.9496598524538,
+        678.7176576349993
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 15,
+      "title": "STYLE & ENVIRONMENT REFERENCES",
+      "bounding": [
+        183.35013778308647,
+        7275.013300815901,
+        1161.1704013633278,
+        980.7503747566861
+      ],
+      "color": "#8AA",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "VHS_KeepIntermediate": true,
+    "VHS_MetadataImage": true,
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "ds": {
+      "scale": 0.28,
+      "offset": [
+        1400,
+        -6400
+      ]
+    },
+    "frontendVersion": "1.61.11",
+    "ue_links": [],
+    "workflowRendererVersion": "Vue-corrected"
+  },
+  "version": 0.4
+}
