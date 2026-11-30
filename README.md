@@ -1,19 +1,72 @@
+<div align="center">
+
 # Playblast-to-Render (P2R)
 
 **A hybrid AI-assisted rendering and compositing pipeline for 3D artists.**
 
-P2R bridges traditional 3D animation and generative video through ComfyUI. It starts with an artist-authored playblast and rendered reference frames, using them to guide visual development and motion while retaining artist control through modular post-processing.
+From artist-authored animation to reference-guided rendering and modular compositing in ComfyUI.
 
-Developed through the animated short *Beyond the Glass*, with underwater character interaction and winter fisherman shots as initial use cases. The original shot workflows were used in Comfy Cloud; these generalized release drafts still require an import and execution test.
+`Maya` · `ComfyUI` · `Generative AI` · `3D Animation` · `VFX`
 
-## Workflows
+[Visual results](#01--visual-results) · [Workflows](#02--download-workflows) · [Getting started](#04--getting-started)
 
-| Workflow | Purpose |
+Developed by **3dArtistWhoCanCode**
+
+</div>
+
+---
+
+## Overview
+
+P2R explores a hybrid production approach that uses traditional 3D animation as the foundation for generative video. Artists provide the motion, staging, camera and visual references; generative models assist with rendering, while independent post-processing modules support selective edits and compositing.
+
+Developed through the animated short *Beyond the Glass*, with underwater character interaction and winter fisherman shots as initial use cases. The original shot workflows were used in Comfy Cloud. The generalized release workflows still require end-to-end execution testing.
+
+## 01 / Visual results
+
+### Underwater scene
+
+A character interaction shot used to explore reference-guided rendering, object-specific material editing, depth-based atmosphere and final compositing.
+
+<!-- Optional: insert a GitHub-generated video attachment URL here on its own line for an inline breakdown player. -->
+
+| Original playblast | AI render | Final composite |
+| --- | --- | --- |
+| [View video](underwater/playblast.mp4) | [View video](underwater/ai_render.mp4) | [View video](underwater/final_composite.mp4) |
+
+**Breakdowns:** [Playblast → AI render](underwater/playblast_to_render_breakdown.mp4) · [AI render → Final composite](underwater/render_to_composite_breakdown.mp4)
+
+### Fisherman scene
+
+A winter miniature scene exploring character identity, environment continuity and the interaction between a fisherman, fishing rig and suspended handbag.
+
+<!-- Optional: insert a GitHub-generated video attachment URL here on its own line. -->
+
+| Original playblast | AI render |
 | --- | --- |
-| [P2R Core](workflows/P2R_Core.json) | Reference-guided playblast-to-render with Seedance 2.0 |
-| [P2R Studio](workflows/P2R_Studio.json) | Core plus independent segmentation, depth estimation, selective video editing, atmosphere and enhancement modules |
+| [View video](fisherman/playblast.mp4) | [View video](fisherman/ai_render.mp4) |
 
-## Pipeline
+**Breakdown:** [Playblast → AI render](fisherman/playblast_to_render_breakdown.mp4)
+
+## 02 / Download workflows
+
+### P2R Core — Generative rendering
+
+The essential reference-guided rendering workflow, from playblast and visual references to a beauty video using Seedance 2.0.
+
+[Open workflow JSON](workflows/P2R_Core.json) (use the file page’s download button)
+
+![P2R Core workflow](p2r_core_workflow.png)
+
+### P2R Studio — Rendering and compositing
+
+Core plus independent modules for SAM3 object mattes, relative depth extraction, selective material editing, depth-based atmosphere and optional video enhancement.
+
+[Open workflow JSON](workflows/P2R_Studio.json) (use the file page’s download button)
+
+![P2R Studio workflow](p2r_studio_workflow.png)
+
+## 03 / Pipeline architecture
 
 ```mermaid
 flowchart TD
@@ -32,7 +85,7 @@ flowchart TD
 
 The Studio modules are **independent, manually staged workflows**, not a single automatically connected end-to-end graph. Export and re-upload the approved video and matching passes as needed. External compositing (e.g., After Effects track mattes and camera lens blur) is not included in the JSON.
 
-## Getting started
+## 04 / Getting started
 
 1. Open [Comfy Cloud](https://cloud.comfy.org/) and import the Core or Studio workflow JSON into the canvas (not API format).
 2. Replace all placeholder media needed by the chosen module with your own files. Media and model weights are not bundled.
@@ -52,7 +105,7 @@ The Studio modules are **independent, manually staged workflows**, not a single 
 | image_6 | Prop detail or attachment reference |
 | image_7 | Clean environment plate |
 
-## Studio modules
+### Studio modules
 
 **Cost control:** the release draft starts with only the beauty Save Video output active. Other save/combine outputs are muted (Never mode). For each subsequent stage, mute the beauty output and enable only the intended output (Always mode), or use partial execution if available. Check the queue before running. Re-enable additional outputs only when deliberately needed.
 
@@ -73,7 +126,7 @@ The Studio modules are **independent, manually staged workflows**, not a single 
 
 At every stage match the source, masks and depth in spatial alignment, frame count, aspect ratio and FPS. Core and Studio render defaults are 1080p; Studio post-processing defaults are 720p, so adjust them consistently or choose a 720p render for that path.
 
-## Requirements
+## 05 / Requirements
 
 The source export used ComfyUI frontend 1.61.11 in Comfy Cloud. Local compatibility and exact backend versions have not been verified.
 
@@ -84,10 +137,11 @@ The source export used ComfyUI frontend 1.61.11 in Comfy Cloud. Local compatibil
 
 Seedance and Topaz require supported API access and may incur credits. Model availability and VRAM requirements depend on the environment. Install missing nodes using trusted sources; see [Credits](CREDITS.md).
 
-## Limitations
+## 06 / Known limitations
 
-This is an experimental artist-directed pipeline, not a deterministic physically based renderer. Generative models may alter geometry, motion, textures, or lighting; masks and depth can flicker or misidentify objects. Always review each shot. The workflow does not include project assets, renders, credentials or model weights. Examples and further documentation can be added after clearance for public sharing.
+This is an experimental artist-directed pipeline, not a deterministic physically based renderer. Generative models may alter geometry, motion, textures, or lighting; masks and depth can flicker or misidentify objects. Always review each shot. The workflow JSON files do not bundle source scene assets, credentials or model weights. The example videos are provided separately for demonstration; they are not required to run the workflows.
 
-## Credits and licensing
+## 07 / Credits and licensing
 
 P2R adapts existing ComfyUI workflows and combines them into a shot-oriented production workflow. See [CREDITS.md](CREDITS.md). The upstream license audit is pending; do not treat this draft as granting redistribution rights. Third-party nodes, models and services retain their own terms.
+
