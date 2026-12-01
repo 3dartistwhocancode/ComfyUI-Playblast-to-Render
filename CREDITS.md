@@ -25,6 +25,14 @@ P2R builds on existing ComfyUI templates and third-party tools. It does not clai
 
 ByteDance (Seedance), Meta (SAM 3), Depth Anything V2 contributors, Wan team (Wan 2.1 VACE), CausVid contributors and Kijai (LoRA distribution), Topaz Labs (Starlight).
 
-## License audit — pending
+## License and Redistribution
 
-The [official workflow_templates repository](https://github.com/Comfy-Org/workflow_templates) advertises MIT, but individual Hub workflow provenance, license notices and any additional upstream sources (including interactive SAM3 masking) must be checked against the actual downloaded originals before distribution. This document is an attribution draft, not a replacement for required copyright and license notices. No new blanket license is assigned here. Do not publicly redistribute the adapted workflow files until permissions are verified and applicable notices are included.
+Comfy Org Support has confirmed that the five upstream workflows listed above are released under the MIT License and may be adapted and redistributed.
+
+The original MIT License and copyright notice are preserved in the [LICENSE](LICENSE) file.
+
+P2R workflow adaptation, pipeline integration, documentation, and original visual demonstrations by **3dartistwhocancode**.
+
+Third-party models, custom nodes, and partner services remain subject to their respective licenses and terms of use. No model weights, API keys, or proprietary model software are distributed.
+
+Any additional community-authored workflow components are subject to separate permission and licensing requirements.
