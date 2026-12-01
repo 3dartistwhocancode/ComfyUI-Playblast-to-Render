@@ -154,7 +154,18 @@ Seedance and Topaz require supported API access and may incur credits. Model ava
 
 This is an experimental artist-directed pipeline, not a deterministic physically based renderer. Generative models may alter geometry, motion, textures, or lighting; masks and depth can flicker or misidentify objects. Always review each shot. The workflow JSON files do not bundle source scene assets, credentials or model weights. The example videos are provided separately for demonstration; they are not required to run the workflows.
 
-## 07 / Credits and licensing
+## Acknowledgments & License
 
-P2R adapts existing ComfyUI workflows and combines them into a shot-oriented production workflow. See [CREDITS.md](CREDITS.md). The upstream license audit is pending; do not treat this draft as granting redistribution rights. Third-party nodes, models and services retain their own terms.
+P2R is an independently adapted and integrated production pipeline built upon the following ComfyUI workflows:
 
+- [Seedance Playblast2Render](https://comfy.org/hub/workflows/seedance-playblast2render-ef543bd4a773/)
+- [SAM3 — Video Masking via Text Prompts](https://comfy.org/hub/workflows/sam3-video-masking-via-text-prompts-0a6672ca248d/)
+- [Video to Depth Map](https://comfy.org/hub/workflows/video-to-depth-map-b4577f326660/)
+- [Wan2.1 VACE Inpainting](https://comfy.org/hub/workflows/wan2-1-vace-inpainting-a1bb55d904c9/)
+- [Video Upscale — Topaz Starlight Precise 2.5](https://comfy.org/hub/workflows/video-upscale-topaz-starlight-precise-2-5-1c77e82713b7/)
+
+Redistribution of adaptations of these five workflows has been confirmed by Comfy Org Support under the MIT License.
+
+Special thanks to the Comfy Org team for their support and contributions to the creative technology community.
+
+See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md) for further details.
