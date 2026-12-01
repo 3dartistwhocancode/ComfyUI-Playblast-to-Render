@@ -19,6 +19,7 @@ P2R builds on existing ComfyUI templates and third-party tools. It does not clai
 - [VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)
 - [ComfyUI-SAM3](https://github.com/PozzettiAndrea/ComfyUI-SAM3)
 - [ComfyUI-DepthAnythingV2](https://github.com/kijai/ComfyUI-DepthAnythingV2)
+- [VFX Utilities — Interactive SAM3 Mask Extraction](https://comfy.org/hub/workflows/vfx-utilities-be0889296f65/)
 - ComfyMath and WAS Node Suite (exact installed versions not recorded in the export; confirm in Manager).
 
 ## Model providers
