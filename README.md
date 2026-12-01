@@ -163,7 +163,7 @@ P2R is an independently adapted and integrated production pipeline built upon th
 - [Video to Depth Map](https://comfy.org/hub/workflows/video-to-depth-map-b4577f326660/)
 - [Wan2.1 VACE Inpainting](https://comfy.org/hub/workflows/wan2-1-vace-inpainting-a1bb55d904c9/)
 - [Video Upscale — Topaz Starlight Precise 2.5](https://comfy.org/hub/workflows/video-upscale-topaz-starlight-precise-2-5-1c77e82713b7/)
-
+- [VFX Utilities — Interactive SAM3 Mask Extraction](https://comfy.org/hub/workflows/vfx-utilities-be0889296f65/)
 Redistribution of adaptations of these five workflows has been confirmed by Comfy Org Support under the MIT License.
 
 Special thanks to the Comfy Org team for their support and contributions to the creative technology community.
